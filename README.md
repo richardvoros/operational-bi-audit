@@ -88,6 +88,10 @@ A példa az Excel-alapú ellenőrzési logikát szemlélteti, nem önálló alka
 
 [A teljes képgaléria – 14 kép](docs/dashboard-kepernyokepek.md)
 
+## Riportautomatizálás / Reporting automation
+
+[Excel és Power Query – kétnyelvű szakmai bemutató, folyamatábrák és mesterséges mintaadatok](docs/reporting-automation.md)
+
 ## Szakmai kompetenciák
 Folyamatfeltárás, rendszermodellezés, üzleti szabályok, adatminőség, BI-validáció, döntéstámogatás. Technológia: Excel, HTML/JavaScript.
 
