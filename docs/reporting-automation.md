@@ -49,3 +49,25 @@ flowchart TD
 This is a conceptual workflow, not documentation of an employer system. The synthetic example above has expected category totals of 30 and 15, with a grand total of 45. It is not an executed Power Query test. No confidential information or unverified savings are disclosed.
 
 [Back to portfolio](../README.md)
+
+## Reprodukálható Power Query M példa / Reproducible M example
+
+Az alábbi önálló példa nem igényel külső fájlt. / This standalone example requires no external file.
+
+```powerquery
+let
+    Source = #table(type table [ID = text, Category = text, Amount = number],
+        {{"T01", "A", 10}, {"T02", "A", 20}, {"T03", "B", 15}}),
+    Grouped = Table.Group(Source, {"Category"},
+        {{"Total", each List.Sum([Amount]), type number}}),
+    Result = Table.Sort(Grouped, {{"Category", Order.Ascending}})
+in
+    Result
+```
+
+| Category | Expected total |
+|---|---:|
+| A | 30 |
+| B | 15 |
+
+A bemeneti és kimeneti összegek egyezésének elvárt értéke 45. A kód Excel Power Query Speciális szerkesztőjébe illeszthető. A tényleges Excel-futtatás még nincs igazolva. / Expected reconciliation total: 45. Paste into the Power Query Advanced Editor. Execution in Excel has not yet been verified.
