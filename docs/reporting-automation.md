@@ -50,6 +50,8 @@ This is a conceptual workflow, not documentation of an employer system. The synt
 
 [Back to portfolio](../README.md)
 
+![Reporting automation – synthetic input, transformation and expected output](images/reporting-automation.svg)
+
 ## Reprodukálható Power Query M példa / Reproducible M example
 
 Az alábbi önálló példa nem igényel külső fájlt. / This standalone example requires no external file.
